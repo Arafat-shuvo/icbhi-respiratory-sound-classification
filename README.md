@@ -19,8 +19,3 @@ Macro-F1 and Accuracy.
 **Dataset:** ICBHI 2017 Respiratory Sound Database (Kaggle). Audio files are
 not included in this repository.
 
-**Note:** Results use 5-fold patient-wise cross-validation rather than the
-official ICBHI train/test split, so numbers are not directly comparable with
-papers that use the official split.
-
-
